@@ -1,0 +1,83 @@
+{
+    "summary": {
+        "overall": {
+            "mean": 76.9,
+            "min": 55,
+            "max": 95,
+            "count": 10
+        },
+        "by_branch": {
+            "CSE": {
+                "mean": 75.5,
+                "min": 55,
+                "max": 91,
+                "count": 4
+            },
+            "ECE": {
+                "mean": 82.0,
+                "min": 72,
+                "max": 95,
+                "count": 3
+            },
+            "ME": {
+                "mean": 73.66666666666667,
+                "min": 64,
+                "max": 83,
+                "count": 3
+            }
+        },
+        "threshold": 70,
+        "filtered_count": 7
+    },
+    "records": [
+        {
+            "ID": 1,
+            "Name": "Asha",
+            "Branch": "CSE",
+            "Score": 88,
+            "Status": "Active"
+        },
+        {
+            "ID": 2,
+            "Name": "Ravi",
+            "Branch": "ECE",
+            "Score": 72,
+            "Status": "Active"
+        },
+        {
+            "ID": 3,
+            "Name": "Neha",
+            "Branch": "CSE",
+            "Score": 91,
+            "Status": "Active"
+        },
+        {
+            "ID": 5,
+            "Name": "Isha",
+            "Branch": "ECE",
+            "Score": 79,
+            "Status": "Active"
+        },
+        {
+            "ID": 7,
+            "Name": "Maya",
+            "Branch": "ME",
+            "Score": 83,
+            "Status": "Active"
+        },
+        {
+            "ID": 8,
+            "Name": "Dev",
+            "Branch": "ECE",
+            "Score": 95,
+            "Status": "Active"
+        },
+        {
+            "ID": 10,
+            "Name": "Om",
+            "Branch": "ME",
+            "Score": 74,
+            "Status": "Active"
+        }
+    ]
+}

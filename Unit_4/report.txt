@@ -1,0 +1,1 @@
+SERVER LOG ANALYSIS REPORT\n==============================\nTotal lines: 1\nTotal words: 97\nTotal characters: 945\nSeverity counts:\n  INFO: 0\n  WARNING: 0\n  ERROR: 0\nTop 5 frequent words:\n  n: 20\n  info: 12\n  completed: 4\n  warning: 4\n  error: 4
